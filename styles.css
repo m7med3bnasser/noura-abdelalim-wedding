@@ -328,10 +328,7 @@ body.is-locked .wpage { overflow: hidden; }
     .w-hero-names { font-size: 50px; }
 }
 
-/* Real hall photo in the hero: hold the cream wash a little stronger at the foot
-   so the scroll cue and the date stay readable over the tables. */
-.w-hero-veil {
-    background:
-        radial-gradient(58% 40% at 50% 46%, rgba(248, 241, 222, 0.92) 0%, rgba(248, 241, 222, 0.55) 58%, rgba(248, 241, 222, 0) 100%),
-        linear-gradient(180deg, rgba(248, 241, 222, 0.30) 0%, rgba(248, 241, 222, 0.18) 45%, rgba(248, 241, 222, 0.34) 72%, rgba(248, 241, 222, 0.80) 100%);
-}
+/* The hall itself, in the venue section beside the map button */
+.w-venue-photo { margin: 26px auto 0; max-width: 420px; }
+.w-venue-photo img { display: block; width: 100%; height: auto; border: 1px solid var(--w-gold-line); padding: 8px; background: var(--w-card); box-shadow: 0 18px 44px -26px rgba(140, 96, 40, 0.45); }
+@media (min-width: 768px) { .w-venue-photo { max-width: 470px; } }
