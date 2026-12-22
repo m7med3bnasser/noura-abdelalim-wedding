@@ -327,3 +327,11 @@ body.is-locked .wpage { overflow: hidden; }
     .w-hero-body { max-width: 460px; }
     .w-hero-names { font-size: 50px; }
 }
+
+/* Real hall photo in the hero: hold the cream wash a little stronger at the foot
+   so the scroll cue and the date stay readable over the tables. */
+.w-hero-veil {
+    background:
+        radial-gradient(58% 40% at 50% 46%, rgba(248, 241, 222, 0.92) 0%, rgba(248, 241, 222, 0.55) 58%, rgba(248, 241, 222, 0) 100%),
+        linear-gradient(180deg, rgba(248, 241, 222, 0.30) 0%, rgba(248, 241, 222, 0.18) 45%, rgba(248, 241, 222, 0.34) 72%, rgba(248, 241, 222, 0.80) 100%);
+}
