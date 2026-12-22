@@ -1,8 +1,9 @@
 (function () {
     'use strict';
 
-    // Friday 8 January 2027, 19:00 Cairo time (EET, UTC+2), fixed so it is the same moment everywhere.
-    var TARGET = Date.parse('2027-01-08T19:00:00+02:00');
+    // Friday 8 January 2027, 14:00 Cairo time (EET, UTC+2) - the doors open at 2 PM,
+    // the evening runs to 6 PM. Fixed so it counts to the same moment everywhere.
+    var TARGET = Date.parse('2027-01-08T14:00:00+02:00');
     var audio = document.getElementById('music');
     var splash = document.getElementById('splash');
     var envelope = document.getElementById('envelope');
